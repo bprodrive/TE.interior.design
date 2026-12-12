@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Diskusi & Kalkulasi RAB - TE Interior Design</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts (Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .rab-range {
+            -webkit-appearance: none;
+            appearance: none;
+            height: 8px;
+            border-radius: 9999px;
+            background: #e5e7eb;
+            outline: none;
+        }
+
+        .rab-range::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 22px;
+            height: 22px;
+            border-radius: 9999px;
+            background: #d97706;
+            border: 3px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+            cursor: pointer;
+        }
+
+        .rab-range::-moz-range-thumb {
+            width: 22px;
+            height: 22px;
+            border-radius: 9999px;
+            background: #d97706;
+            border: 3px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 min-h-screen flex flex-col">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="../../TE_Interior_Design_Final_Fix_Foto_Minimalis.html"
+                class="text-xl lg:text-2xl font-bold text-amber-700 whitespace-nowrap">
+                TE Interior Design
+            </a>
+
+            <div class="hidden md:flex gap-4 lg:gap-5 text-sm font-medium text-gray-700 items-center whitespace-nowrap">
+                <a href="../../TE_Interior_Design_Final_Fix_Foto_Minimalis.html"
+                    class="hover:text-amber-700 transition">Beranda</a>
+                <a href="../tentang/index.html" class="hover:text-amber-700 transition">Tentang</a>
+                <a href="../portfolio/index.html" class="hover:text-amber-700 transition">Portfolio</a>
+                <a href="../tim/index.html" class="hover:text-amber-700 transition">Tim Kami</a>
+                <a href="../katalog/index.html" class="hover:text-amber-700 transition">Katalog & Visualisasi</a>
+                <a href="../diskusi-kalkulasi/index.html"
+                    class="text-amber-700 font-semibold border-b-2 border-amber-700 pb-1 transition">Diskusi &amp;
+                    Kalkulasi</a>
+                <a href="../testimoni/index.html" class="hover:text-amber-700 transition">Testimoni</a>
+                <a href="../faq/index.html" class="hover:text-amber-700 transition">FAQ</a>
+            </div>
+
+            <button type="button" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')"
+                class="md:hidden text-gray-700 hover:text-amber-700 focus:outline-none p-2" aria-label="Toggle Menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-white border-t border-gray-100 px-6 py-3 space-y-1 shadow-inner">
+            <a href="../../TE_Interior_Design_Final_Fix_Foto_Minimalis.html"
+                class="block py-2 text-gray-700 hover:text-amber-700 transition">Beranda</a>
+            <a href="../tentang/index.html" class="block py-2 text-gray-700 hover:text-amber-700 transition">Tentang</a>
+            <a href="../portfolio/index.html"
+                class="block py-2 text-gray-700 hover:text-amber-700 transition">Portfolio</a>
+            <a href="../tim/index.html" class="block py-2 text-gray-700 hover:text-amber-700 transition">Tim Kami</a>
+            <a href="../katalog/index.html" class="block py-2 text-gray-700 hover:text-amber-700 transition">Katalog &
+                Visualisasi</a>
+            <a href="../diskusi-kalkulasi/index.html" class="block py-2 text-amber-700 font-semibold">Diskusi &amp;
+                Kalkulasi</a>
+            <a href="../testimoni/index.html"
+                class="block py-2 text-gray-700 hover:text-amber-700 transition">Testimoni</a>
+            <a href="../faq/index.html" class="block py-2 text-gray-700 hover:text-amber-700 transition">FAQ</a>
+        </div>
+    </nav>
+
+    <main class="flex-1 pt-16">
+
+        <!-- BAGIAN 1: KALKULASI ESTIMASI HARGA & SIMULASI RAB -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-14">
+                    <span
+                        class="inline-block text-xs font-semibold uppercase tracking-[0.2em] text-amber-700 bg-amber-50 border border-amber-200 px-4 py-1.5 rounded-full mb-4">
+                        Simulasi Anggaran Transparan
+                    </span>
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4 text-gray-900">
+                        Diskusi &amp; Kalkulasi RAB
+                    </h1>
+                    <p class="text-gray-600 max-w-2xl mx-auto">
+                        Hitung estimasi harga dan simulasi Rencana Anggaran Biaya (RAB) sesuai paket layanan serta luas
+                        ruangan Anda secara langsung.
+                    </p>
+                </div>
+
+                <!-- PILIHAN PAKET LAYANAN -->
+                <div class="mb-10">
+                    <h2 class="text-lg font-bold text-gray-900 mb-4">1. Pilih Paket / Layanan</h2>
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4" id="package-grid">
+                        <button type="button" onclick="selectPackage('desain')" id="pkg-desain"
+                            class="pkg-card text-left p-5 rounded-2xl border-2 border-gray-200 bg-white hover:border-amber-500 transition">
+                            <span
+                                class="inline-block text-[11px] font-semibold uppercase tracking-wider text-gray-600 bg-gray-100 px-2.5 py-0.5 rounded-full mb-2">Konsep</span>
+                            <h3 class="font-bold text-base text-gray-900 mb-1">Desain Only</h3>
+                            <p class="text-xs text-gray-500 mb-3">Layout 2D, render 3D realistis, &amp; gambar kerja
+                                teknis.</p>
+                            <p class="text-sm font-bold text-amber-700">Rp 250.000 <span
+                                    class="text-xs font-normal text-gray-500">/ m&sup2;</span></p>
+                        </button>
+
+                        <button type="button" onclick="selectPackage('minimalis')" id="pkg-minimalis"
+                            class="pkg-card text-left p-5 rounded-2xl border-2 border-amber-600 bg-amber-50/40 shadow-md transition">
+                            <span
+                                class="inline-block text-[11px] font-semibold uppercase tracking-wider text-amber-800 bg-amber-100 px-2.5 py-0.5 rounded-full mb-2">Populer</span>
+                            <h3 class="font-bold text-base text-gray-900 mb-1">Minimalis Fungsional</h3>
+                            <p class="text-xs text-gray-500 mb-3">Desain + pengerjaan interior HPL, cat, &amp; plafon
+                                minimalis.</p>
+                            <p class="text-sm font-bold text-amber-700">Rp 2.800.000 <span
+                                    class="text-xs font-normal text-gray-500">/ m&sup2;</span></p>
+                        </button>
+
+                        <button type="button" onclick="selectPackage('modern')" id="pkg-modern"
+                            class="pkg-card text-left p-5 rounded-2xl border-2 border-gray-200 bg-white hover:border-amber-500 transition">
+                            <span
+                                class="inline-block text-[11px] font-semibold uppercase tracking-wider text-gray-600 bg-gray-100 px-2.5 py-0.5 rounded-full mb-2">Premium</span>
+                            <h3 class="font-bold text-base text-gray-900 mb-1">Modern Kontemporer</h3>
+                            <p class="text-xs text-gray-500 mb-3">Desain + panel kayu, kaca, finishing duco, &amp;
+                                pencahayaan LED.</p>
+                            <p class="text-sm font-bold text-amber-700">Rp 4.200.000 <span
+                                    class="text-xs font-normal text-gray-500">/ m&sup2;</span></p>
+                        </button>
+
+                        <button type="button" onclick="selectPackage('luxury')" id="pkg-luxury"
+                            class="pkg-card text-left p-5 rounded-2xl border-2 border-gray-200 bg-white hover:border-amber-500 transition">
+                            <span
+                                class="inline-block text-[11px] font-semibold uppercase tracking-wider text-gray-600 bg-gray-100 px-2.5 py-0.5 rounded-full mb-2">Bespoke</span>
+                            <h3 class="font-bold text-base text-gray-900 mb-1">Luxury Signature</h3>
+                            <p class="text-xs text-gray-500 mb-3">Material marmer alami, aksen kuningan, &amp; furnitur
+                                bespoke.</p>
+                            <p class="text-sm font-bold text-amber-700">Rp 6.500.000 <span
+                                    class="text-xs font-normal text-gray-500">/ m&sup2;</span></p>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PARAMETER & HASIL SIMULASI RAB -->
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+                    <!-- Panel Input Kiri -->
+                    <div class="lg:col-span-5 bg-gray-50 border border-gray-200 rounded-3xl p-6 sm:p-8 space-y-6">
+                        <h2 class="text-lg font-bold text-gray-900">2. Detail Ruangan &amp; Layanan Tambahan</h2>
+
+                        <div>
+                            <label for="room-type" class="block text-sm font-semibold text-gray-700 mb-2">Tipe
+                                Ruangan</label>
+                            <select id="room-type" onchange="calculateRAB()"
+                                class="w-full border border-gray-300 rounded-xl p-3.5 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-600">
+                                <option value="1.0">Ruang Tamu / Keluarga (Standar 1.0x)</option>
+                                <option value="1.05">Kamar Tidur Utama (1.05x)</option>
+                                <option value="1.2">Dapur &amp; Kitchen Set (1.2x)</option>
+                                <option value="1.15">Kantor / Ruang Komersial (1.15x)</option>
+                                <option value="1.0">Full Rumah / Apartemen (1.0x)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <label for="area-input" class="text-sm font-semibold text-gray-700">Luas Ruangan
+                                    (m&sup2;)</label>
+                                <div class="flex items-center gap-1.5">
+                                    <input id="area-input" type="number" min="10" max="300" value="36"
+                                        oninput="syncArea(this.value)"
+                                        class="w-20 border border-gray-300 rounded-lg px-2.5 py-1 text-right font-bold text-amber-700 bg-white text-sm">
+                                    <span class="text-xs font-semibold text-gray-500">m&sup2;</span>
+                                </div>
+                            </div>
+                            <input id="area-range" type="range" min="10" max="300" value="36"
+                                oninput="syncArea(this.value)" class="rab-range w-full">
+                            <div class="flex justify-between text-[11px] text-gray-400 mt-1">
+                                <span>10 m&sup2;</span>
+                                <span>150 m&sup2;</span>
+                                <span>300 m&sup2;</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <p class="text-sm font-semibold text-gray-700 mb-3">Layanan Tambahan (Opsional)</p>
+                            <div class="space-y-2.5">
+                                <label
+                                    class="flex items-center justify-between gap-3 p-3 bg-white rounded-xl border border-gray-200 cursor-pointer hover:border-amber-500 transition">
+                                    <span class="flex items-center gap-2.5 text-sm text-gray-700">
+                                        <input type="checkbox" id="addon-furniture" onchange="calculateRAB()"
+                                            class="w-4 h-4 accent-amber-600 rounded">
+                                        Custom Furnitur Built-in
+                                    </span>
+                                    <span class="text-xs font-semibold text-amber-700">+Rp 850rb/m&sup2;</span>
+                                </label>
+
+                                <label
+                                    class="flex items-center justify-between gap-3 p-3 bg-white rounded-xl border border-gray-200 cursor-pointer hover:border-amber-500 transition">
+                                    <span class="flex items-center gap-2.5 text-sm text-gray-700">
+                                        <input type="checkbox" id="addon-lighting" onchange="calculateRAB()"
+                                            class="w-4 h-4 accent-amber-600 rounded">
+                                        Smart Lighting &amp; Kelistrikan
+                                    </span>
+                                    <span class="text-xs font-semibold text-amber-700">+Rp 250rb/m&sup2;</span>
+                                </label>
+
+                                <label
+                                    class="flex items-center justify-between gap-3 p-3 bg-white rounded-xl border border-gray-200 cursor-pointer hover:border-amber-500 transition">
+                                    <span class="flex items-center gap-2.5 text-sm text-gray-700">
+                                        <input type="checkbox" id="addon-demolition" onchange="calculateRAB()"
+                                            class="w-4 h-4 accent-amber-600 rounded">
+                                        Bongkar &amp; Persiapan Sipil
+                                    </span>
+                                    <span class="text-xs font-semibold text-amber-700">+Rp 350rb/m&sup2;</span>
+                                </label>
+
+                                <label
+                                    class="flex items-center justify-between gap-3 p-3 bg-white rounded-xl border border-gray-200 cursor-pointer hover:border-amber-500 transition">
+                                    <span class="flex items-center gap-2.5 text-sm text-gray-700">
+                                        <input type="checkbox" id="addon-supervision" onchange="calculateRAB()"
+                                            class="w-4 h-4 accent-amber-600 rounded">
+                                        Supervisi Lapangan Intensif
+                                    </span>
+                                    <span class="text-xs font-semibold text-amber-700">+Rp 4,5jt</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel Output RAB Kanan -->
+                    <div class="lg:col-span-7 bg-white border border-gray-200 rounded-3xl shadow-lg overflow-hidden">
+                        <div
+                            class="bg-gray-900 text-white p-6 sm:p-8 flex flex-wrap items-center justify-between gap-4">
+                            <div>
+                                <p class="text-xs uppercase tracking-widest text-amber-400 font-semibold mb-1">Estimasi
+                                    Total RAB</p>
+                                <h3 id="rab-total" class="text-3xl sm:text-4xl font-extrabold text-white">Rp 100.800.000
+                                </h3>
+                                <p id="rab-meta" class="text-xs text-gray-300 mt-1">Paket Minimalis Fungsional &bull; 36
+                                    m&sup2; &bull; Estimasi 5-6 Minggu</p>
+                            </div>
+                            <span id="rab-per-sqm"
+                                class="bg-amber-600 text-white text-xs font-semibold px-4 py-2 rounded-full">
+                                Rp 2.800.000 / m&sup2;
+                            </span>
+                        </div>
+
+                        <div class="p-6 sm:p-8">
+                            <h4 class="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-4">Rincian
+                                Simulasi RAB</h4>
+                            <div class="overflow-x-auto">
+                                <table class="w-full text-sm text-left">
+                                    <thead>
+                                        <tr class="border-b border-gray-200 text-gray-500 text-xs uppercase">
+                                            <th class="py-2.5 pr-4">Komponen Biaya</th>
+                                            <th class="py-2.5 px-4 text-center">Porsi</th>
+                                            <th class="py-2.5 pl-4 text-right">Estimasi Nominal</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="rab-breakdown-body" class="divide-y divide-gray-100">
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <p class="text-xs text-gray-400 mt-5 leading-relaxed">
+                                *Angka di atas merupakan simulasi estimasi awal. Nilai RAB final akan disesuaikan
+                                setelah survei lokasi dan pemilihan material spesifik.
+                            </p>
+
+                            <div class="mt-6 flex flex-wrap gap-3">
+                                <button type="button" onclick="copyRABSummary()"
+                                    class="px-5 py-3 rounded-xl border border-gray-300 text-gray-700 font-semibold text-sm hover:bg-gray-50 transition">
+                                    Salin Ringkasan RAB
+                                </button>
+                                <button type="button" onclick="applyRABToConsultForm()"
+                                    class="px-6 py-3 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm transition shadow-md">
+                                    Ajukan Konsultasi RAB Ini &rarr;
+                                </button>
+                                <span id="copy-feedback"
+                                    class="hidden self-center text-xs font-semibold text-green-700 bg-green-50 px-3 py-1.5 rounded-full">
+                                    Tersalin!
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGIAN 2: RUANG DISKUSI & KONSULTASI TERPADU -->
+        <section id="contact" class="py-20 bg-gray-100 border-t border-gray-200">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-12">
+                    <span
+                        class="inline-block text-xs font-semibold uppercase tracking-[0.2em] text-amber-700 bg-amber-50 border border-amber-200 px-4 py-1.5 rounded-full mb-3">
+                        Diskusi &amp; Konsultasi Gratis
+                    </span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-3">
+                        Ruang Diskusi &amp; Konsultasi Proyek
+                    </h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto text-sm sm:text-base">
+                        Kirim pertanyaan seputar RAB, material, atau ajukan konsultasi desain gratis. Tim desainer kami
+                        akan merespons dan menghubungi Anda dalam 1x24 jam kerja.
+                    </p>
+                </div>
+
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+                    <!-- SATU FORM TERPADU -->
+                    <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-3xl shadow-md border border-gray-200">
+                        <div id="rab-autofill-banner"
+                            class="hidden mb-6 bg-amber-50 border border-amber-200 text-amber-900 rounded-2xl px-4 py-3.5 text-sm flex items-center justify-between gap-3">
+                            <span><strong>Simulasi RAB terhubung:</strong> Gaya desain, luas ruangan, dan rincian RAB di
+                                atas telah diisikan otomatis.</span>
+                            <button type="button"
+                                onclick="document.getElementById('rab-autofill-banner').classList.add('hidden')"
+                                class="text-amber-700 font-bold text-lg leading-none px-1">&times;</button>
+                        </div>
+
+                        <form onsubmit="submitUnifiedConsult(event)" class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="consult-name" class="block text-sm font-semibold text-gray-700 mb-1.5">Nama
+                                    Lengkap *</label>
+                                <input id="consult-name" type="text" placeholder="Contoh: Rina Sari" required
+                                    class="w-full border border-gray-300 p-3.5 rounded-xl bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-600 transition">
+                            </div>
+
+                            <div>
+                                <label for="consult-contact"
+                                    class="block text-sm font-semibold text-gray-700 mb-1.5">Email / No. WhatsApp
+                                    *</label>
+                                <input id="consult-contact" type="text" placeholder="Email atau No. WhatsApp" required
+                                    class="w-full border border-gray-300 p-3.5 rounded-xl bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-600 transition">
+                            </div>
+
+                            <div>
+                                <label for="styleSelect"
+                                    class="block text-sm font-semibold text-gray-700 mb-1.5">Pilihan Gaya / Paket
+                                    *</label>
+                                <select id="styleSelect"
+                                    class="w-full border border-gray-300 p-3.5 rounded-xl bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-600 transition">
+                                    <option value="Minimalis">Minimalis</option>
+                                    <option value="Modern">Modern</option>
+                                    <option value="Luxury">Luxury</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="areaInput"
+                                    class="block text-sm font-semibold text-gray-700 mb-1.5">Perkiraan Luas Ruangan
+                                    (m&sup2;)</label>
+                                <input id="areaInput" type="number" placeholder="Contoh: 36"
+                                    class="w-full border border-gray-300 p-3.5 rounded-xl bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-600 transition">
+                            </div>
+
+                            <div class="sm:col-span-2">
+                                <label for="planFile" class="block text-sm font-semibold text-gray-700 mb-1.5">Unggah
+                                    Foto / Denah Ruangan (Opsional)</label>
+                                <input id="planFile" type="file"
+                                    class="w-full border border-gray-300 p-3 rounded-xl bg-white text-sm file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-amber-100 file:text-amber-800 hover:file:bg-amber-200 transition">
+                            </div>
+
+                            <div class="sm:col-span-2">
+                                <label for="needsTextarea"
+                                    class="block text-sm font-semibold text-gray-700 mb-1.5">Pertanyaan / Kebutuhan
+                                    Proyek &amp; Catatan RAB *</label>
+                                <textarea id="needsTextarea" rows="5" required
+                                    placeholder="Tulis pertanyaan seputar estimasi biaya, material, atau detail ruangan impian Anda..."
+                                    class="w-full border border-gray-300 p-3.5 rounded-xl bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-600 transition"></textarea>
+                            </div>
+
+                            <div class="sm:col-span-2 flex items-center gap-2.5">
+                                <input id="post-to-forum" type="checkbox" checked
+                                    class="w-4 h-4 accent-amber-600 rounded">
+                                <label for="post-to-forum" class="text-xs sm:text-sm text-gray-600 cursor-pointer">
+                                    Tampilkan juga pertanyaan ini di papan diskusi publik di samping
+                                </label>
+                            </div>
+
+                            <button type="submit"
+                                class="sm:col-span-2 bg-amber-600 hover:bg-amber-700 text-white font-semibold py-4 rounded-xl transition shadow-lg text-base">
+                                Kirim Diskusi &amp; Konsultasi
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- PAPAN DISKUSI PUBLIK -->
+                    <div class="lg:col-span-5 space-y-4">
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-gray-500 px-1">Diskusi Terbaru</h3>
+                        <div id="discussion-list" class="space-y-4">
+                            <div class="bg-white p-6 rounded-3xl shadow-sm border border-gray-200">
+                                <div class="flex items-center justify-between gap-2 mb-2">
+                                    <span class="font-bold text-gray-900 text-sm">Andi Pratama</span>
+                                    <span
+                                        class="text-[11px] font-semibold text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-full">Minimalis</span>
+                                </div>
+                                <p class="text-sm text-gray-600 leading-relaxed mb-3">
+                                    Untuk apartemen tipe 2BR luas 42 m&sup2;, apakah paket Minimalis Fungsional sudah
+                                    termasuk kitchen set dan lemari kamar utama?
+                                </p>
+                                <div class="bg-gray-50 rounded-2xl p-3.5 border border-gray-100 text-xs text-gray-600">
+                                    <span class="font-bold text-gray-900">Tim TE Interior:</span> Untuk furnitur
+                                    built-in seperti kitchen set &amp; wardrobe custom, Anda dapat mencentang opsi
+                                    <em>Custom Furnitur Built-in</em> pada kalkulator di atas agar estimasi RAB lebih
+                                    akurat.
+                                </div>
+                            </div>
+
+                            <div class="bg-white p-6 rounded-3xl shadow-sm border border-gray-200">
+                                <div class="flex items-center justify-between gap-2 mb-2">
+                                    <span class="font-bold text-gray-900 text-sm">Maya Kusuma</span>
+                                    <span
+                                        class="text-[11px] font-semibold text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-full">Modern</span>
+                                </div>
+                                <p class="text-sm text-gray-600 leading-relaxed mb-3">
+                                    Berapa lama estimasi pengerjaan ruang tamu dan ruang makan sekitar 50 m&sup2; untuk
+                                    konsep Modern Kontemporer?
+                                </p>
+                                <div class="bg-gray-50 rounded-2xl p-3.5 border border-gray-100 text-xs text-gray-600">
+                                    <span class="font-bold text-gray-900">Tim TE Interior:</span> Rata-rata 7&ndash;8
+                                    minggu termasuk tahap desain 3D, produksi furnitur di workshop, hingga instalasi di
+                                    lokasi.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-amber-700 text-white text-center py-6">
+        &copy; 2026 TE Interior Design. Semua Hak Dilindungi.
+    </footer>
+
+    <!-- WHATSAPP FLOATING BUTTON -->
+    <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer"
+        class="fixed bottom-6 right-6 z-50 group" title="Hubungi Kami via WhatsApp">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp"
+            class="w-14 h-14 hover:scale-110 transition shadow-2xl rounded-full">
+    </a>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button onclick="window.scrollTo({top:0,behavior:'smooth'})"
+        class="fixed bottom-24 right-6 bg-amber-600 text-white w-12 h-12 rounded-full shadow-lg hover:bg-amber-700 transition flex items-center justify-center font-bold text-2xl z-40"
+        title="Kembali ke atas">
+        &uarr;
+    </button>
+
+    <script>
+        const packageConfig = {
+            desain: {
+                name: 'Desain Only',
+                rate: 250000,
+                style: 'Minimalis',
+                weeksBase: 2,
+                splits: [
+                    { label: 'Survei & Konsep Layout 2D', pct: 25 },
+                    { label: 'Visualisasi 3D Rendering', pct: 45 },
+                    { label: 'Gambar Kerja Teknis & RAB Detail', pct: 30 }
+                ]
+            },
+            minimalis: {
+                name: 'Minimalis Fungsional',
+                rate: 2800000,
+                style: 'Minimalis',
+                weeksBase: 4,
+                splits: [
+                    { label: 'Desain & Gambar Kerja', pct: 10 },
+                    { label: 'Material & Finishing HPL / Cat', pct: 45 },
+                    { label: 'Pekerjaan Plafon, Lantai & MEP', pct: 25 },
+                    { label: 'Jasa Tukang & Instalasi', pct: 20 }
+                ]
+            },
+            modern: {
+                name: 'Modern Kontemporer',
+                rate: 4200000,
+                style: 'Modern',
+                weeksBase: 6,
+                splits: [
+                    { label: 'Desain 3D & Gambar Kerja', pct: 10 },
+                    { label: 'Material Kayu, Kaca & Finishing Duco', pct: 48 },
+                    { label: 'Pekerjaan Sipil & LED Ambience', pct: 22 },
+                    { label: 'Jasa Tukang & Instalasi', pct: 20 }
+                ]
+            },
+            luxury: {
+                name: 'Luxury Signature',
+                rate: 6500000,
+                style: 'Luxury',
+                weeksBase: 8,
+                splits: [
+                    { label: 'Desain Eksklusif & Kurasi Material', pct: 10 },
+                    { label: 'Marmer Alami, Brass & Material Impor', pct: 50 },
+                    { label: 'Pekerjaan Sipil & Smart System', pct: 20 },
+                    { label: 'Tenaga Ahli & Quality Control', pct: 20 }
+                ]
+            }
+        };
+
+        let currentPackage = 'minimalis';
+
+        function formatRupiah(num) {
+            return 'Rp ' + Math.round(num).toLocaleString('id-ID');
+        }
+
+        function selectPackage(key) {
+            if (!packageConfig[key]) return;
+            currentPackage = key;
+
+            document.querySelectorAll('.pkg-card').forEach(card => {
+                card.className = 'pkg-card text-left p-5 rounded-2xl border-2 border-gray-200 bg-white hover:border-amber-500 transition';
+            });
+            const activeCard = document.getElementById('pkg-' + key);
+            if (activeCard) {
+                activeCard.className = 'pkg-card text-left p-5 rounded-2xl border-2 border-amber-600 bg-amber-50/40 shadow-md transition';
+            }
+            calculateRAB();
+        }
+
+        function syncArea(val) {
+            const clamped = Math.max(10, Math.min(300, Number(val) || 10));
+            document.getElementById('area-input').value = clamped;
+            document.getElementById('area-range').value = clamped;
+            calculateRAB();
+        }
+
+        function calculateRAB() {
+            const pkg = packageConfig[currentPackage];
+            const area = Math.max(10, Math.min(300, Number(document.getElementById('area-input').value) || 36));
+            const multiplier = Number(document.getElementById('room-type').value) || 1.0;
+
+            const baseTotal = pkg.rate * area * multiplier;
+
+            const addFurniture = document.getElementById('addon-furniture').checked ? 850000 * area : 0;
+            const addLighting = document.getElementById('addon-lighting').checked ? 250000 * area : 0;
+            const addDemolition = document.getElementById('addon-demolition').checked ? 350000 * area : 0;
+            const addSupervision = document.getElementById('addon-supervision').checked ? 4500000 : 0;
+
+            const grandTotal = baseTotal + addFurniture + addLighting + addDemolition + addSupervision;
+            const effectivePerSqm = grandTotal / area;
+            const estWeeks = pkg.weeksBase + Math.floor(area / 45);
+
+            document.getElementById('rab-total').textContent = formatRupiah(grandTotal);
+            document.getElementById('rab-per-sqm').textContent = formatRupiah(effectivePerSqm) + ' / m²';
+            document.getElementById('rab-meta').textContent =
+                `Paket ${pkg.name} • ${area} m² • Estimasi ${estWeeks}–${estWeeks + 2} Minggu`;
+
+            const roomSelect = document.getElementById('room-type');
+            const roomLabel = roomSelect.options[roomSelect.selectedIndex].text;
+            const selectedAddons = [];
+            if (addFurniture > 0) selectedAddons.push(`Custom Furnitur Built-in (${formatRupiah(addFurniture)})`);
+            if (addLighting > 0) selectedAddons.push(`Smart Lighting & Kelistrikan (${formatRupiah(addLighting)})`);
+            if (addDemolition > 0) selectedAddons.push(`Bongkar & Persiapan Sipil (${formatRupiah(addDemolition)})`);
+            if (addSupervision > 0) selectedAddons.push(`Supervisi Lapangan Intensif (${formatRupiah(addSupervision)})`);
+
+            const breakdownLines = pkg.splits.map(
+                item => `- ${item.label} (${item.pct}%): ${formatRupiah(baseTotal * (item.pct / 100))}`
+            );
+            const rabSummary = [
+                `[Simulasi RAB - TE Interior Design]`,
+                `Paket: ${pkg.name}`,
+                `Tipe Ruangan: ${roomLabel}`,
+                `Luas Ruangan: ${area} m²`,
+                `Layanan Tambahan: ${selectedAddons.length ? selectedAddons.join(', ') : 'Tidak ada'}`,
+                `Estimasi Durasi: ${estWeeks}–${estWeeks + 2} Minggu`,
+                `Total Estimasi RAB: ${formatRupiah(grandTotal)} (${formatRupiah(effectivePerSqm)}/m²)`,
+                `Rincian Biaya:`,
+                ...breakdownLines
+            ].join('\n');
+
+            window.latestRABSummary = rabSummary;
+            window.latestRABState = { style: pkg.style, area: area, rab: rabSummary };
+
+            const rows = pkg.splits.map(item => {
+                const amount = baseTotal * (item.pct / 100);
+                return `
+                <tr>
+                    <td class="py-3 pr-4 text-gray-700 font-medium">${item.label}</td>
+                    <td class="py-3 px-4 text-center text-gray-500">${item.pct}%</td>
+                    <td class="py-3 pl-4 text-right font-semibold text-gray-900">${formatRupiah(amount)}</td>
+                </tr>
+            `;
+            });
+
+            const addOns = [
+                { label: 'Tambahan: Custom Furnitur Built-in', amount: addFurniture },
+                { label: 'Tambahan: Smart Lighting & Kelistrikan', amount: addLighting },
+                { label: 'Tambahan: Bongkar & Persiapan Sipil', amount: addDemolition },
+                { label: 'Tambahan: Supervisi Lapangan Intensif', amount: addSupervision }
+            ];
+
+            addOns.forEach(addon => {
+                if (addon.amount > 0) {
+                    const pct = ((addon.amount / grandTotal) * 100).toFixed(1);
+                    rows.push(`
+                    <tr class="bg-amber-50/40">
+                        <td class="py-3 pr-4 text-amber-900 font-medium">${addon.label}</td>
+                        <td class="py-3 px-4 text-center text-amber-700">${pct}%</td>
+                        <td class="py-3 pl-4 text-right font-semibold text-amber-800">${formatRupiah(addon.amount)}</td>
+                    </tr>
+                `);
+                }
+            });
+
+            document.getElementById('rab-breakdown-body').innerHTML = rows.join('');
+        }
+
+        function copyRABSummary() {
+            const summary = window.latestRABSummary || '';
+            if (navigator.clipboard && summary) {
+                navigator.clipboard.writeText(summary);
+            }
+            const fb = document.getElementById('copy-feedback');
+            fb.classList.remove('hidden');
+            setTimeout(() => fb.classList.add('hidden'), 2000);
+        }
+
+        function submitUnifiedConsult(e) {
+            e.preventDefault();
+            const name = document.getElementById('consult-name').value.trim();
+            const style = document.getElementById('styleSelect').value;
+            const area = document.getElementById('areaInput').value.trim();
+            const message = document.getElementById('needsTextarea').value.trim();
+            const postToForum = document.getElementById('post-to-forum').checked;
+
+            if (!name || !message) return;
+
+            if (postToForum) {
+                const card = document.createElement('div');
+                card.className = 'bg-white p-6 rounded-3xl shadow-sm border border-amber-200';
+                card.innerHTML = `
+                <div class="flex items-center justify-between gap-2 mb-2">
+                    <span class="font-bold text-gray-900 text-sm"></span>
+                    <span class="text-[11px] font-semibold text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-full"></span>
+                </div>
+                <p class="text-sm text-gray-600 leading-relaxed mb-3 whitespace-pre-line"></p>
+                <div class="bg-amber-50/60 rounded-2xl p-3 text-xs text-amber-900">
+                    Diskusi &amp; konsultasi Anda telah diterima. Tim kami akan segera menanggapi dan menghubungi Anda.
+                </div>
+            `;
+                card.querySelector('span.font-bold').textContent = name;
+                card.querySelector('span.text-amber-700').textContent = area ? `${style} • ${area} m²` : style;
+                card.querySelector('p').textContent = message;
+                document.getElementById('discussion-list').prepend(card);
+            }
+
+            alert('Terima kasih! Diskusi & konsultasi Anda telah dikirim. Tim desainer kami akan menghubungi Anda dalam waktu 1x24 jam kerja.');
+            e.target.reset();
+            document.getElementById('rab-autofill-banner').classList.add('hidden');
+        }
+
+        function applyRABToConsultForm() {
+            calculateRAB();
+            const state = window.latestRABState;
+            if (!state) return;
+
+            const select = document.getElementById('styleSelect');
+            if (select) select.value = state.style;
+
+            const areaInput = document.getElementById('areaInput');
+            if (areaInput) areaInput.value = state.area;
+
+            const needsTextarea = document.getElementById('needsTextarea');
+            if (needsTextarea) needsTextarea.value = state.rab;
+
+            const banner = document.getElementById('rab-autofill-banner');
+            if (banner) banner.classList.remove('hidden');
+
+            const contactEl = document.getElementById('contact');
+            if (contactEl) contactEl.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            calculateRAB();
+            const params = new URLSearchParams(window.location.search);
+            const styleParam = params.get('style');
+            const select = document.getElementById('styleSelect');
+            if (styleParam && select) {
+                const validOptions = Array.from(select.options).map(opt => opt.value);
+                if (validOptions.includes(styleParam)) {
+                    select.value = styleParam;
+                }
+            }
+        });
+    </script>
+
+</body>
+
+</html>
